@@ -1,0 +1,198 @@
+{
+  "tool": "built-in image_gen",
+  "style": "Use case: photorealistic-natural. Asset type: editorial photograph for a premium Cameroonian recruitment and HR consultancy website. Photorealistic, refined candid commercial photography, believable contemporary Cameroon setting, Black African adult professionals, natural skin texture, soft natural daylight, restrained navy blue, warm neutral and white palette, realistic architecture and equipment. No logos, no watermark, no captions, no readable text, no collage, no borders. Fictional illustrative scene, not a photograph of an actual named company or person.",
+  "assets": [
+    {
+      "key": "hero",
+      "group": "images",
+      "w": 1024,
+      "h": 1536,
+      "scene": "Vertical portrait composition 2:3. Three African professionals, two women and one man, having a focused friendly discussion around a table in a bright contemporary office, professional navy and cream clothing. People grouped centrally in the upper-middle of the frame, medium-wide environmental view, clear faces well inside frame, office windows and greenery, leave the lower quarter quiet for an overlapping website card.",
+      "output": "public/images/hero.webp"
+    },
+    {
+      "key": "challenges",
+      "group": "images",
+      "w": 1440,
+      "h": 1080,
+      "scene": "Landscape composition 4:3. An African female hiring manager thoughtfully reviewing a modest pile of candidate folders at her desk, calm expression, three-quarter view, soft daylight, tasteful understated office. Paper content indistinct. Subject centered, environmental medium shot.",
+      "output": "public/images/challenges.webp"
+    },
+    {
+      "key": "why-cto",
+      "group": "images",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5, framed with ample space around people for responsive cropping. A female African recruitment consultant listening attentively to a male African candidate across a small table, natural eye contact, relaxed professional body language, light contemporary meeting room, medium-wide shot with both faces centered in the middle of the image.",
+      "output": "public/images/why-cto.webp"
+    },
+    {
+      "key": "about",
+      "group": "images",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. An elegant contemporary consulting office meeting space in Cameroon, no people. Natural oak table with closed notebooks and a laptop, navy upholstered chairs, large windows, warm natural light and a leafy plant. Architectural editorial photograph, inviting and believable, no signage or company branding. This is an illustrative office scene.",
+      "output": "public/images/about.webp"
+    },
+    {
+      "key": "candidates",
+      "group": "images",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5 with subject entirely within the central half-height to allow a wide responsive crop. Confident young adult African woman with natural textured hair, cream blouse and navy trousers, holding a closed slim notebook, gentle natural smile in a modern bright coworking space. Environmental portrait from waist up, spacious composition, not a close-up.",
+      "output": "public/images/candidates.webp"
+    },
+    {
+      "key": "request",
+      "group": "images",
+      "w": 1440,
+      "h": 1080,
+      "scene": "Landscape composition 4:3. African female HR manager and male recruitment consultant sharing a natural professional handshake at the end of a meeting, medium view including faces and hands, polished light office, authentic restrained expressions, papers and closed laptop on table.",
+      "output": "public/images/request.webp"
+    },
+    {
+      "key": "recrutement",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. Side view of an African female recruiter interviewing an African male candidate at a small meeting table, both centrally grouped with ample margins for vertical crops, bright modern office, attentive expressions, unbranded notebook on table.",
+      "output": "public/images/services/recrutement.webp"
+    },
+    {
+      "key": "chasse",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. A mature African female executive in a tailored navy suit seated in a refined contemporary executive office, soft urban Cameroon skyline through window behind, thoughtful confident expression, central waist-up environmental portrait with ample surrounding space for responsive crops.",
+      "output": "public/images/services/chasse.webp"
+    },
+    {
+      "key": "placement",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. Two African technical staff, a woman and a man, collaborating at a tidy assembly workshop workbench, wearing clean navy workwear and appropriate safety glasses, inspecting a small mechanical component. Centered subjects, medium-wide environmental shot, authentic professional workplace.",
+      "output": "public/images/services/placement.webp"
+    },
+    {
+      "key": "externalisation",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. African recruitment coordinator standing beside a planning board in a bright office, arranging plain blue and neutral sticky notes into organized columns while a colleague watches. No legible writing. Main people and board clustered centrally for responsive crops.",
+      "output": "public/images/services/externalisation.webp"
+    },
+    {
+      "key": "evaluation",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. African adult professional completing a practical skills assessment on a laptop at a clean desk with a female assessor nearby observing attentively. Bright quiet assessment room, focused natural expressions, centered subjects, screens indistinct.",
+      "output": "public/images/services/evaluation.webp"
+    },
+    {
+      "key": "conseil",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. Three African HR professionals collaborating in a strategy workshop around a small meeting table, consultant discussing a simple diagram on paper, muted sticky notes, authentic engaged expressions, main subjects centered for alternate crops, soft natural light.",
+      "output": "public/images/services/conseil.webp"
+    },
+    {
+      "key": "formation",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. African professional trainer standing beside a flipchart leading a small adult training session for three seated African professionals, comfortable bright learning room, plain abstract blue marks on flipchart without letters. Centered group, medium-wide editorial photo.",
+      "output": "public/images/services/formation.webp"
+    },
+    {
+      "key": "interim",
+      "group": "services",
+      "w": 1600,
+      "h": 1000,
+      "scene": "Landscape composition 8:5. Two adult African temporary logistics staff receiving a practical shift briefing from a supervisor in a well-organized warehouse, navy uniforms and high visibility vests, centrally grouped, realistic clean working environment, no visible company brand.",
+      "output": "public/images/services/interim.webp"
+    },
+    {
+      "key": "banque",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. A modern retail bank interior in Cameroon, African female banking advisor welcoming a male customer across a desk, glass partitions, refined navy and warm wood finishes, no bank logo or readable signage, subjects in upper middle.",
+      "output": "public/images/sectors/banque.webp"
+    },
+    {
+      "key": "tech",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. Two African telecommunications engineers, a woman and a man, checking a network equipment rack in a tidy modern server room, one holding a laptop, calm focused working scene, realistic cable management, subtle blue indicator lights, faces centered in upper half.",
+      "output": "public/images/sectors/tech.webp"
+    },
+    {
+      "key": "industrie",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African female industrial technician in navy workwear, hard hat and safety glasses inspecting a clean production line from a safe walkway, realistic manufacturing machinery, softly lit modern factory, environmental medium shot.",
+      "output": "public/images/sectors/industrie.webp"
+    },
+    {
+      "key": "commerce",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African male retail floor manager checking stock with a tablet in a bright organized supermarket aisle, rows of neutral unbranded packaged goods, colleague in soft-focus background, realistic Cameroon urban retail setting, natural work scene.",
+      "output": "public/images/sectors/commerce.webp"
+    },
+    {
+      "key": "btp",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African female civil engineer and male colleague wearing safety helmets and high visibility vests reviewing building plans at a contemporary urban construction site in Cameroon, unfinished concrete building in background, calm natural daylight, faces upper-middle, no hazardous action.",
+      "output": "public/images/sectors/btp.webp"
+    },
+    {
+      "key": "transport",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African logistics supervisor wearing hard hat and high visibility vest holding a tablet at a port freight terminal inspired by coastal Cameroon, stacked shipping containers and distant gantry cranes, medium-wide environmental composition, no logos or readable container markings.",
+      "output": "public/images/sectors/transport.webp"
+    },
+    {
+      "key": "hotellerie",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African female hotel receptionist in refined navy professional attire welcoming a guest at a warm contemporary hotel reception, wood and stone counter, elegant tropical greenery, believable upscale Cameroon hospitality scene, welcoming natural expression, no logos.",
+      "output": "public/images/sectors/hotellerie.webp"
+    },
+    {
+      "key": "tourisme",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African local adult tour guide walking with two adult visitors on a coastal path in southern Cameroon, lush tropical greenery, palms and Atlantic ocean, relaxed professional guided excursion, landscape occupies much of frame, natural morning light, no signage.",
+      "output": "public/images/sectors/tourisme.webp"
+    },
+    {
+      "key": "sante",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. African female doctor in a white coat and male nurse in navy scrubs discussing a closed patient folder in a bright clean contemporary clinic corridor, calm professional interaction, natural daylight, no patients, no procedures, no readable medical data.",
+      "output": "public/images/sectors/sante.webp"
+    },
+    {
+      "key": "ong",
+      "group": "sectors",
+      "w": 1200,
+      "h": 1500,
+      "scene": "Vertical portrait composition 4:5. Three African adult community project coordinators collaborating around a table with notebooks under the shaded veranda of a community center in Cameroon, practical neutral clothing, greenery and simple well-kept building, respectful grounded documentary photography, no logos, no distressed people.",
+      "output": "public/images/sectors/ong.webp"
+    }
+  ]
+}
