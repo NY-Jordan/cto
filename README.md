@@ -99,3 +99,4 @@ et un bandeau de consentement ajouté au moment de leur activation.
 Créer `src/content/en/` avec les mêmes exports que `src/content/fr/`, l'aiguiller dans `src/content/index.ts`,
 puis introduire un segment `app/[locale]` (`src/i18n/config.ts`).
 # cto
+# cto
